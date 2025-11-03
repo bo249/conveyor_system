@@ -37,6 +37,7 @@ This project includes two parts: the vehicle conveying system and the storage st
 <img src="image/esp_conveyor_wire.jpg" alt="Wiring Diagram" width="500"> <br>  
 <img src="image/pico_conveyor_wire.jpg" alt="Wiring Diagram" width="500"> <br>  
 # 成果展示
+<img src="image/conveyor_result.jpg" alt="Wiring Diagram" width="500"> <br> 
 儲物站輸送：https://youtu.be/oQasGstUjkc <br>
 車輛輸送:https://youtu.be/wuLO_iqoTJs <br>
 整體運送流程：https://youtu.be/7L0yq6id8mw
